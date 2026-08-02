@@ -1,0 +1,54 @@
+baseURL: "/"
+locale: "vi"
+title: "Quách Minh Hoàng | Network Intern"
+enableRobotsTXT: true
+disableKinds: [taxonomy, term, RSS]
+
+params:
+  name: "Quách Minh Hoàng"
+  role: "IT Support / Network Engineer"
+  phone: "0933638784"
+  email: "quachminhhoang89@gmail.com"
+  facebook: "https://www.facebook.com/hoang.quach.98837"
+  location: "Phường Tân Tạo, Thành Phố Hồ Chí Minh"
+  objective: "Với nền tảng kiến thức CCNA và kỹ năng quản trị hệ thống (Windows/Linux), tôi mong muốn vị trí Thực tập sinh System/Network để ứng dụng kiến thức vào môi trường Data Center thực tế. Mục tiêu ngắn hạn của tôi là nắm vững quy trình vận hành và hoàn thiện các chứng chỉ quốc tế CCNA, LPIC-1, CCNP. Về dài hạn, tôi định hướng phát triển chuyên sâu để trở thành một Network Engineer chuyên nghiệp."
+  education:
+    school: "Đại Học Công Nghệ TP. Hồ Chí Minh (HUTECH)"
+    period: "2022 — nay"
+    gpa: "3.43/4.0"
+    major: "Mạng Máy Tính"
+  experience:
+    - company: "Amazon Web Services (AWS) Việt Nam"
+      title: "Thực tập sinh"
+      period: "04/2026 — 07/2026"
+      description: "Thực tập tại Amazon Web Services Việt Nam thuộc nhóm FCAJ, tham gia môi trường làm việc chuyên nghiệp trong lĩnh vực điện toán đám mây và hạ tầng công nghệ."
+  projects:
+    - title: "Hệ thống kiểm soát truy cập web (Proxy Server với Squid)"
+      period: "03/2026 — 04/2026"
+      role: "System Administrator"
+      description: "Triển khai máy chủ Linux CentOS 7 làm Gateway trên VMware. Cấu hình IP Forwarding và tường lửa firewalld để quản lý luồng mạng. Quản trị Squid Proxy kiểm soát HTTP/HTTPS. Xây dựng ACL lọc nội dung, chặn tên miền (Blacklist) và từ khóa URL. Áp dụng cơ chế Caching lưu trữ tài nguyên web, giúp giảm độ trễ và tiết kiệm băng thông mạng."
+    - title: "Giám sát thiết bị và hệ thống bằng ZABBIX"
+      period: "03/2026 — 04/2026"
+      role: "Monitoring Engineer"
+      description: "Xây dựng mô hình mạng kết nối máy ảo VMware (Linux Server). Triển khai và tối ưu hóa hệ thống Zabbix Server 7.0 LTS. Cấu hình giao thức IPFIX/NetFlow để giám sát lưu lượng thực tế, phục vụ truy vết nguyên nhân gốc rễ khi có sự cố nghẽn mạng. Thiết lập các Trigger logic chéo giữa tầng Ứng dụng và tầng Mạng. Tích hợp kịch bản tự động phục hồi dịch vụ (Auto-restart qua SSH) khi phát hiện tràn RAM và cấu hình đẩy cảnh báo thời gian thực về kênh Telegram."
+  skills:
+    - label: "Mạng máy tính"
+      value: "CCNA, VLAN, SD-WAN."
+    - label: "Hệ thống (System & Virtualization)"
+      value: "Windows Server / Linux (CentOS). Ảo hóa với VMware, EVE-NG. Các dịch vụ FTP, DNS, DHCP, HTTP."
+    - label: "Công cụ giám sát & Cloud"
+      value: "Cloud AWS, SNMP, IPFIX bằng phần mềm OpManager, Zabbix."
+  certifications_url: "https://drive.google.com/drive/folders/1jhJpjRNgKWlLjZ6V6PCRnNbTTz38wB5y?usp=drive_link"
+  certifications:
+    - label: "AWS Academy: Cloud Foundations"
+      date: "04/2026"
+      url: "https://www.credly.com/badges/64ad58b2-428b-4de9-9d50-1e399db27068"
+    - label: "Chứng chỉ Tiếng Anh CEF chuẩn B1"
+      date: "01/2026"
+    - label: "Chứng nhận khóa học CCNA tại VNPRO"
+      date: "07/2025"
+  awards:
+    - label: "Vòng Bán kết — HUTECH IT Got Talent 2025"
+      date: "2025"
+    - label: "Đã tham gia — HUTECH'S Net Cracking Challenges 2024"
+      date: "2024"

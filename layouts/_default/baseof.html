@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="{{ .Params.html_lang | default site.Language.Locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="{{ .Params.description | default site.Params.objective }}">
+    <title>{{ .Title | default site.Title }}</title>
+    {{ with resources.Get "css/main.css" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+    {{ with resources.Get "css/language.css" }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+  </head>
+  <body>
+    {{ block "main" . }}{{ end }}
+  </body>
+</html>
