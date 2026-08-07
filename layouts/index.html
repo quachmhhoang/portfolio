@@ -15,7 +15,7 @@
 
   <section><h2>Học vấn</h2><div class="education"><div class="row-title"><strong>Trường: {{ .Site.Params.education.school }}</strong><time>{{ .Site.Params.education.period }}</time></div><p><strong>GPA:</strong> {{ .Site.Params.education.gpa }}</p><p><strong>Chuyên ngành:</strong> {{ .Site.Params.education.major }}</p></div></section>
 
-  <section><h2>Kinh nghiệm làm việc</h2><div class="projects">{{ range .Site.Params.experience }}<article><div class="row-title"><strong>{{ .company }}</strong><time>{{ .period }}</time></div><p><strong>Vị trí: {{ .title }}</strong></p><p class="body-copy">{{ .description }}</p></article>{{ end }}</div></section>
+  <section><h2>Kinh nghiệm làm việc</h2><div class="projects">{{ range .Site.Params.experience }}{{ $project := .project }}<article><div class="row-title"><strong>{{ .company }}</strong><time>{{ .period }}</time></div><p><strong>Vị trí: {{ .title }}</strong></p><p class="body-copy">{{ .description }} {{ with .project_url }}<a href="{{ . }}" target="_blank" rel="noreferrer">{{ $project }}</a>{{ end }}</p></article>{{ end }}</div></section>
 
   <section><h2>Dự án tiêu biểu</h2><div class="projects">{{ range .Site.Params.projects }}<article><div class="row-title"><strong>{{ .title }}</strong><time>{{ .period }}</time></div><p><strong>Vai trò: {{ .role }}</strong></p><p class="body-copy">{{ .description }}</p></article>{{ end }}</div></section>
 

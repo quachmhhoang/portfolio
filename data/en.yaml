@@ -14,7 +14,9 @@ experience:
   - company: "Amazon Web Services (AWS) Vietnam"
     title: "Intern"
     period: "Apr 2026 — Jul 2026"
-    description: "Interned at Amazon Web Services Vietnam as part of the FCAJ team, gaining experience in a professional cloud computing and technology infrastructure environment. Developed an IT Helpdesk system website for an enterprise using AWS services."
+    description: "Interned at Amazon Web Services Vietnam as part of the FCAJ team, gaining experience in a professional cloud computing and technology infrastructure environment."
+    project: "Developed an IT Helpdesk system website for an enterprise using AWS services."
+    project_url: "https://quachmhhoang.github.io/awsportfolio/"
 projects:
   - title: "Web Access Control System (Squid Proxy Server)"
     period: "Mar 2026 — Apr 2026"
