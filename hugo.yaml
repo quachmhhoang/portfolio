@@ -21,7 +21,7 @@ params:
     - company: "Amazon Web Services (AWS) Việt Nam"
       title: "Thực tập sinh"
       period: "04/2026 — 07/2026"
-      description: "Thực tập tại Amazon Web Services Việt Nam thuộc nhóm FCAJ, tham gia môi trường làm việc chuyên nghiệp trong lĩnh vực điện toán đám mây và hạ tầng công nghệ."
+      description: "Thực tập tại Amazon Web Services Việt Nam thuộc nhóm FCAJ, tham gia môi trường làm việc chuyên nghiệp trong lĩnh vực điện toán đám mây và hạ tầng công nghệ. Thực hiện dự án xây dựng website hệ thống IT Helpdesk cho doanh nghiệp bằng các dịch vụ AWS."
   projects:
     - title: "Hệ thống kiểm soát truy cập web (Proxy Server với Squid)"
       period: "03/2026 — 04/2026"
