@@ -11,6 +11,10 @@ education:
   gpa: "3.43/4.0"
   major: "Computer Networking"
 experience:
+  - company: "Wi-Mesh"
+    title: "Probationary Employee"
+    period: "Sep 2026 — Oct 2026"
+    description: "Completed a two-month probationary period at Wi-Mesh."
   - company: "Amazon Web Services (AWS) Vietnam"
     title: "Intern"
     period: "Apr 2026 — Jul 2026"
